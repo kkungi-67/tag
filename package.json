@@ -1,0 +1,14 @@
+{
+  "name": "kkung-dodgeball-online",
+  "version": "1.1.0",
+  "private": true,
+  "description": "꿍의 3D 술잡 온라인 게임 서버",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0",
+    "pg": "^8.13.1"
+  }
+}
